@@ -18,7 +18,7 @@
 </td>
 <td valign="middle" width="440">
 <p>🎓 Computer Engineer student</p>
-<p>⚙️low level and Ai enjoyer</p>
+<p>⚙️low sys level and Ai enjoyer</p>
 <p>✨massage me on telegram for collabs</p>
 <p>୨୧ btw, i use lazy vim </p>
 </td>
