@@ -20,7 +20,7 @@
 <p>🎓 Computer Engineer student</p>
 <p>⚙️low sys level and Ai enjoyer</p>
 <p>✨massage me on telegram for collabs</p>
-<p>୨୧ btw, i use lazy vim </p>
+<p>i use LazyVim on Arch btw (in my dreams)</p>
 </td>
 </tr>
 </table>
