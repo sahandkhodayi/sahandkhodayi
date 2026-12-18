@@ -1,18 +1,19 @@
 # Project gallery assets
 
-This folder stores local thumbnails for the profile README.
+This folder contains the local thumbnail images used by the profile README.
 
-## Pending screenshot
+## Current thumbnails
 
-Add the Math Network screenshot here as:
+- `number-guesser.jpg`
+- `black-hole.jpg`
+- `neural-network.jpg`
+- `ml-models.jpg`
+- `math-network.jpg`
 
-`math-network.png`
+The five JPG previews above were cropped from the terminal-style project board uploaded to the profile repository root. They are compact gallery artwork, not literal application screenshots.
 
-A temporary card image is currently used in the profile README:
-`math-network-placeholder.svg`
+The ML / AI Foundations card currently uses its actual graph image from the project repository.
 
-When the screenshot is ready, upload `math-network.png` here and update the Math Network card in the root `README.md` to use it.
+## Replacing a preview
 
-## Other project thumbnails
-
-The current gallery reuses screenshots and research figures hosted in their respective project repositories. This avoids duplicating large image files.
+To use a real screenshot later, overwrite the matching JPG and keep its filename. The root `README.md` already points to these paths.
