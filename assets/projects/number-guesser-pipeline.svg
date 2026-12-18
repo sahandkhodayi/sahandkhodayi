@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520">
+  <rect width="960" height="520" fill="#101513"/>
+  <rect x="22" y="22" width="916" height="476" rx="12" fill="none" stroke="#526d59" stroke-width="2"/>
+  <path d="M22 74H938" stroke="#526d59" stroke-width="2"/>
+  <circle cx="52" cy="48" r="7" fill="#d87969"/>
+  <circle cx="78" cy="48" r="7" fill="#d4b36b"/>
+  <circle cx="104" cy="48" r="7" fill="#8fb58b"/>
+  <text x="140" y="55" fill="#a8c6a5" font-family="monospace" font-size="20">/var/lib/number-guesser/pipeline</text>
+  <text x="68" y="124" fill="#8fb58b" font-family="monospace" font-size="17">INFERENCE ROUTE // 28x28 INPUT → NATIVE OUTPUT</text>
+  <rect x="70" y="168" width="180" height="210" rx="8" fill="#18221c" stroke="#718d75" stroke-width="2"/>
+  <text x="92" y="198" fill="#d4dfd2" font-family="monospace" font-size="17">INPUT</text>
+  <g fill="#9dc49a">
+    <rect x="100" y="222" width="16" height="16"/><rect x="120" y="222" width="16" height="16"/><rect x="140" y="222" width="16" height="16"/>
+    <rect x="80" y="242" width="16" height="16"/><rect x="100" y="242" width="16" height="16"/><rect x="160" y="242" width="16" height="16"/>
+    <rect x="80" y="262" width="16" height="16"/><rect x="160" y="262" width="16" height="16"/>
+    <rect x="100" y="282" width="16" height="16"/><rect x="140" y="282" width="16" height="16"/>
+    <rect x="160" y="302" width="16" height="16"/><rect x="180" y="302" width="16" height="16"/>
+    <rect x="140" y="322" width="16" height="16"/><rect x="160" y="322" width="16" height="16"/>
+  </g>
+  <text x="91" y="358" fill="#8b9b8c" font-family="monospace" font-size="13">DRAW DIGIT</text>
+  <path d="M270 274H350" stroke="#d4b36b" stroke-width="3"/><path d="M338 262L350 274L338 286" fill="none" stroke="#d4b36b" stroke-width="3"/>
+  <rect x="370" y="190" width="220" height="170" rx="8" fill="#18221c" stroke="#718d75" stroke-width="2"/>
+  <text x="393" y="220" fill="#d4dfd2" font-family="monospace" font-size="17">CNN / PYTORCH</text>
+  <g stroke="#8fb58b" stroke-width="2" fill="none">
+    <path d="M405 258L470 245L540 263M405 295L470 245M405 258L470 315L540 263M405 295L470 315L540 263"/>
+  </g>
+  <g fill="#d4b36b">
+    <circle cx="405" cy="258" r="8"/><circle cx="405" cy="295" r="8"/>
+    <circle cx="470" cy="245" r="9"/><circle cx="470" cy="315" r="9"/>
+    <circle cx="540" cy="263" r="9"/>
+  </g>
+  <text x="411" y="342" fill="#8b9b8c" font-family="monospace" font-size="13">TRAIN → EXPORT</text>
+  <path d="M610 274H690" stroke="#d4b36b" stroke-width="3"/><path d="M678 262L690 274L678 286" fill="none" stroke="#d4b36b" stroke-width="3"/>
+  <rect x="710" y="190" width="180" height="170" rx="8" fill="#18221c" stroke="#718d75" stroke-width="2"/>
+  <text x="739" y="220" fill="#d4dfd2" font-family="monospace" font-size="17">NATIVE C</text>
+  <text x="742" y="270" fill="#8fb58b" font-family="monospace" font-size="23">weights.bin</text>
+  <text x="742" y="304" fill="#8fb58b" font-family="monospace" font-size="23">→  7</text>
+  <text x="742" y="342" fill="#8b9b8c" font-family="monospace" font-size="13">RAYLIB UI</text>
+  <path d="M70 414H890" stroke="#526d59" stroke-width="1"/>
+  <text x="70" y="450" fill="#a8c6a5" font-family="monospace" font-size="18">PYTORCH DOES THE TRAINING. C DOES THE INFERENCE.</text>
+  <text x="70" y="475" fill="#8b9b8c" font-family="monospace" font-size="13">SCHEMATIC // NOT A SCREENSHOT</text>
+</svg>
