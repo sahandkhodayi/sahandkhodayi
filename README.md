@@ -7,80 +7,142 @@
    /       \
   l  u   u  l
 --l----*----l--
-   \   w   /     
+   \   w   /
      ======
    /       \ __
    l        l\ \
-   l        l/ /   
+   l        l/ /
    l  l l   l /
    \ ml lm /_/
 </pre>
 </td>
 <td valign="middle" width="440">
-<p>🎓 Computer Engineer student</p>
-<p>⚙️Ai enjoyer</p>
-<p>✨massage me on telegram for collabs</p>
-<p>i use LazyVim on Arch btw</p>
+<p><code>root@sahand:~$ whoami</code></p>
+<p><strong>Sahand</strong> · Computer Engineering student</p>
+<p>🧠 AI / ML · ⚙️ Systems · low-level computing</p>
+<p>🐧 Arch Linux · LazyVim</p>
+<p>✨ Open to interesting projects and collaborations</p>
 </td>
 </tr>
 </table>
+<p><code>STATUS: BUILDING // BREAKING THINGS TO UNDERSTAND THEM</code></p>
 </div>
 
-## 🧪 Projects
+---
+
+## `/home/sahand/experiments`
+
+<sub>06 artifacts indexed · click a thumbnail or title to inspect the repository</sub>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [🔢 Number Guesser](https://github.com/sahandkhodayi/Number-Guesser)
-A handwritten-digit recognition app: draw a digit and let a CNN predict it. The model is trained in PyTorch, then exported to run inference in native C with a Raylib desktop interface.
+<a href="https://github.com/sahandkhodayi/Number-Guesser">
+  <img src="assets/projects/number-guesser-pipeline.svg" alt="Number Guesser inference pipeline schematic" width="100%">
+</a>
 
-**Tech:** Python · PyTorch · C · Raylib
+<sub>FIG 001 · PIPELINE SCHEMATIC · PYTORCH → C</sub>
 
-</td>
-<td width="50%" valign="top">
+### [01 // Number Guesser](https://github.com/sahandkhodayi/Number-Guesser)
 
-### [🌌 Black Hole](https://github.com/sahandkhodayi/Black-Hole)
-A physics-and-ML learning project exploring how light bends around a Schwarzschild black hole using numerical differential-equation solving, with plans to investigate neural networks and physics-informed learning.
+A handwritten-digit CNN trained in PyTorch, exported for native C inference, and wrapped in a Raylib desktop interface.
 
-**Tech:** Python · SciPy · Numerical methods · ML
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [🧠 Neural Network From Scratch](https://github.com/sahandkhodayi/NN-s-from-scratch-with-viuals)
-A neural network built with Python and NumPy, implementing forward propagation, backpropagation, and gradient descent, with visualizations to make training easier to understand.
-
-**Tech:** Python · NumPy · Neural networks
+`Python` · `PyTorch` · `C` · `Raylib`
 
 </td>
 <td width="50%" valign="top">
 
-### [📈 Machine Learning Models](https://github.com/sahandkhodayi/Machine-learning-Models)
-Implementations of linear and logistic regression from scratch, including feature scaling, gradient descent, loss functions, evaluation metrics, and training plots.
+<a href="https://github.com/sahandkhodayi/Black-Hole">
+  <img src="https://raw.githubusercontent.com/sahandkhodayi/Black-Hole/main/presentation/research/figures/05_reference_trajectory_gallery.png" alt="Black Hole photon trajectory gallery" width="100%">
+</a>
 
-**Tech:** Python · NumPy · Mathematics
+<sub>FIG 002 · PHOTON TRAJECTORIES · SCHWARZSCHILD SPACETIME</sub>
+
+### [02 // Black Hole](https://github.com/sahandkhodayi/Black-Hole)
+
+Numerical light-bending simulations around a Schwarzschild black hole, with experiments comparing supervised MLP and PPO trajectory prediction.
+
+`Python` · `SciPy` · `ODEs` · `ML / RL`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [📐 Math Network](https://github.com/sahandkhodayi/Math-Network)
-An MLP that learns to approximate mathematical functions from generated data, using Fourier features to help represent more complex patterns.
+<a href="https://github.com/sahandkhodayi/NN-s-from-scratch-with-viuals">
+  <img src="https://raw.githubusercontent.com/sahandkhodayi/NN-s-from-scratch-with-viuals/main/assets/gui.jpg" alt="Neural Network From Scratch application interface" width="100%">
+</a>
 
-**Tech:** Python · PyTorch · NumPy
+<sub>FIG 003 · APPLICATION CAPTURE · NUMPY</sub>
+
+### [03 // Neural Network From Scratch](https://github.com/sahandkhodayi/NN-s-from-scratch-with-viuals)
+
+A neural network implemented with NumPy: forward propagation, backpropagation, gradient descent, and visual training experiments.
+
+`Python` · `NumPy` · `Neural Networks`
 
 </td>
 <td width="50%" valign="top">
 
-### [📚 ML / AI Foundations Library](https://github.com/sahandkhodayi/ml-ai-library-projects)
-A growing collection of notes and hands-on implementations covering the math, algorithms, and core ideas behind machine learning.
+<a href="https://github.com/sahandkhodayi/Machine-learning-Models">
+  <img src="https://raw.githubusercontent.com/sahandkhodayi/Machine-learning-Models/main/assets/logistic.png" alt="Logistic regression model visualization" width="100%">
+</a>
 
-**Topics:** Linear algebra · Calculus · Algorithms · ML
+<sub>FIG 004 · CLASSIFICATION OUTPUT · FROM SCRATCH</sub>
+
+### [04 // Machine Learning Models](https://github.com/sahandkhodayi/Machine-learning-Models)
+
+Linear and logistic regression implementations, including feature scaling, gradient descent, loss functions, evaluation, and training plots.
+
+`Python` · `NumPy` · `Optimization`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/sahandkhodayi/Math-Network">
+  <img src="assets/projects/math-network-placeholder.svg" alt="Math Network screenshot placeholder" width="100%">
+</a>
+
+<sub>FIG 005 · VISUAL CAPTURE PENDING · FUNCTION APPROXIMATION</sub>
+
+### [05 // Math Network](https://github.com/sahandkhodayi/Math-Network)
+
+An MLP exploring mathematical function approximation with generated data and Fourier features.
+
+`Python` · `PyTorch` · `NumPy`
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/sahandkhodayi/ml-ai-library-projects">
+  <img src="https://raw.githubusercontent.com/sahandkhodayi/ml-ai-library-projects/main/Linear-Models/assets/Graph.png" alt="Linear model graph from the ML and AI foundations library" width="100%">
+</a>
+
+<sub>FIG 006 · FOUNDATIONS ARCHIVE · MATH → IMPLEMENTATION</sub>
+
+### [06 // ML / AI Foundations Library](https://github.com/sahandkhodayi/ml-ai-library-projects)
+
+A growing collection of notes and hands-on implementations covering the mathematics, algorithms, and core ideas behind machine learning.
+
+`Linear Algebra` · `Calculus` · `Probability` · `ML`
 
 </td>
 </tr>
 </table>
+
+---
+
+## `/var/log/notes`
+
+```text
+[ OK ] curiosity.service
+[ OK ] archlinux.environment
+[RUN ] machine-learning.experiments
+[RUN ] systems-and-kernels.journey
+[WARN] sleep.schedule: not found
+```
+
+<sub>There is always another layer to understand.</sub>
