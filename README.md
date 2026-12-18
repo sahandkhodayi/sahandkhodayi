@@ -2,26 +2,25 @@
 
 <pre>
 ┌──────────────────────────────────────────────────────────────────────┐
-│  SAHAND // PERSONAL COMPUTING ENVIRONMENT                    [v0.19] │
+│  SAHAND // PERSONAL COMPUTING ENVIRONMENT                    [v0.20] │
 ├──────────────────────────────────────────────────────────────────────┤
 │                                                                      │
-│   ███████╗ █████╗ ██╗  ██╗ █████╗ ███╗   ██╗██████╗                 │
-│   ██╔════╝██╔══██╗██║  ██║██╔══██╗████╗  ██║██╔══██╗                │
-│   ███████╗███████║███████║███████║██╔██╗ ██║██║  ██║                │
-│   ╚════██║██╔══██╗██╔══██║██╔══██║██║╚██╗██║██║  ██║                │
-│   ███████║██║  ██║██║  ██║██║  ██║██║ ╚████║██████╔╝                │
-│   ╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═════╝                │
+│   ███████╗ █████╗ ██╗  ██╗ █████╗ ███╗   ██╗██████╗                  │
+│   ██╔════╝██╔══██╗██║  ██║██╔══██╗████╗  ██║██╔══██╗                 │ 
+│   ███████╗███████║███████║███████║██╔██╗ ██║██║  ██║                 │
+│   ╚════██║██╔══██╗██╔══██║██╔══██║██║╚██╗██║██║  ██║                 │
+│   ███████║██║  ██║██║  ██║██║  ██║██║ ╚████║██████╔╝                 │
+│   ╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═════╝                  │
 │                                                                      │
 │           MACHINE LEARNING  /  SYSTEMS  /  LOW-LEVEL                 │
 │                                                                      │
-│   "I want to know what happens underneath the abstraction."         │
+│                                                                      │
 │                                                                      │
 └──────────────────────────────────────────────────────────────────────┘
 </pre>
 
-**Computer Engineering student · AI/ML builder · Systems enthusiast**
 
-[ REPOSITORIES ](https://github.com/sahandkhodayi?tab=repositories) · [ PROFILE README SOURCE ](https://github.com/sahandkhodayi/sahandkhodayi/blob/main/README.md)
+
 
 </div>
 
@@ -29,7 +28,6 @@
 
 ## <code>$ whoami</code>
 
-I'm Sahand. I build things to understand how they work — from neural networks and numerical simulations to the lower layers of the machine.
 
 <pre>
 USER       sahand
@@ -42,7 +40,6 @@ INTERESTS  learning systems, computer architecture, operating systems,
 MOOD       curious; occasionally segfaulting
 </pre>
 
-I like project-first learning, visual experiments, and getting past the API to understand the mechanism underneath.
 
 ---
 
@@ -151,51 +148,4 @@ A growing collection of notes and hands-on implementations covering the mathemat
 
 ---
 
-## <code>$ cat /var/log/current-processes</code>
 
-<pre>
-[ OK ] curiosity.service                 loaded
-[ OK ] archlinux.environment             active
-[ RUN ] machine-learning.experiments     running
-[ RUN ] systems-and-kernels.journey      in progress
-[ TODO ] understand-the-entire-machine   unrealistic
-[ WARN ] sleep.schedule                  not found
-</pre>
-
-## <code>$ pacman -Qe | grep -E 'tools|interests'</code>
-
-| Layer | Current toolkit / interests |
-|:--|:--|
-| Languages | Python · C |
-| ML | PyTorch · NumPy · SciPy |
-| Systems | Linux · computer architecture · operating systems |
-| Workflow | Git · terminal · LazyVim |
-| Curiosity | Assembly · kernels · intelligent agents |
-
----
-
-## <code>$ ./contact --open-channel</code>
-
-Have a good research idea, want to collaborate, or just want to talk about computers?
-
-**[Find me on GitHub](https://github.com/sahandkhodayi?tab=repositories)**
-
-<sub>There is always another layer beneath the abstraction.</sub>
-
-<div align="center">
-
-<pre>
-     .       *        .         .       *
-          _______
-         / _____ \       SYSTEM HALTED?
-        / /     \\ \\      nah. just thinking.
-        | | 0 0 || |
-        | |  ^  || |
-         \\ \\___// /
-          \\_____/
-       [ daemon is idle ]
-</pre>
-
-<sub>END OF TRANSMISSION · BUILT WITH CURIOSITY, NOT CONFIGURED FOR NORMAL USE</sub>
-
-</div>
