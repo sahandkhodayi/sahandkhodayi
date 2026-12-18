@@ -26,6 +26,7 @@
 </tr>
 </table>
 <p><code>STATUS: BUILDING // BREAKING THINGS TO UNDERSTAND THEM</code></p>
+<p><a href="8d066866-9ff9-4951-b3ab-f9ba3a4c9cd8.png">[ view the full terminal project board ]</a></p>
 </div>
 
 ---
@@ -39,10 +40,10 @@
 <td width="50%" valign="top">
 
 <a href="https://github.com/sahandkhodayi/Number-Guesser">
-  <img src="assets/projects/number-guesser-pipeline.svg" alt="Number Guesser inference pipeline schematic" width="100%">
+  <img src="assets/projects/number-guesser.jpg" alt="Number Guesser preview from the terminal project board" width="100%">
 </a>
 
-<sub>FIG 001 · PIPELINE SCHEMATIC · PYTORCH → C</sub>
+<sub>FIG 001 · INFERENCE INTERFACE · PYTORCH → C</sub>
 
 ### [01 // Number Guesser](https://github.com/sahandkhodayi/Number-Guesser)
 
@@ -54,10 +55,10 @@ A handwritten-digit CNN trained in PyTorch, exported for native C inference, and
 <td width="50%" valign="top">
 
 <a href="https://github.com/sahandkhodayi/Black-Hole">
-  <img src="https://raw.githubusercontent.com/sahandkhodayi/Black-Hole/main/presentation/research/figures/05_reference_trajectory_gallery.png" alt="Black Hole photon trajectory gallery" width="100%">
+  <img src="assets/projects/black-hole.jpg" alt="Black Hole preview from the terminal project board" width="100%">
 </a>
 
-<sub>FIG 002 · PHOTON TRAJECTORIES · SCHWARZSCHILD SPACETIME</sub>
+<sub>FIG 002 · PHOTON FIELD · SCHWARZSCHILD SPACETIME</sub>
 
 ### [02 // Black Hole](https://github.com/sahandkhodayi/Black-Hole)
 
@@ -71,10 +72,10 @@ Numerical light-bending simulations around a Schwarzschild black hole, with expe
 <td width="50%" valign="top">
 
 <a href="https://github.com/sahandkhodayi/NN-s-from-scratch-with-viuals">
-  <img src="https://raw.githubusercontent.com/sahandkhodayi/NN-s-from-scratch-with-viuals/main/assets/gui.jpg" alt="Neural Network From Scratch application interface" width="100%">
+  <img src="assets/projects/neural-network.jpg" alt="Neural network architecture preview" width="100%">
 </a>
 
-<sub>FIG 003 · APPLICATION CAPTURE · NUMPY</sub>
+<sub>FIG 003 · NETWORK TOPOLOGY · NUMPY</sub>
 
 ### [03 // Neural Network From Scratch](https://github.com/sahandkhodayi/NN-s-from-scratch-with-viuals)
 
@@ -86,10 +87,10 @@ A neural network implemented with NumPy: forward propagation, backpropagation, g
 <td width="50%" valign="top">
 
 <a href="https://github.com/sahandkhodayi/Machine-learning-Models">
-  <img src="https://raw.githubusercontent.com/sahandkhodayi/Machine-learning-Models/main/assets/logistic.png" alt="Logistic regression model visualization" width="100%">
+  <img src="assets/projects/ml-models.jpg" alt="Machine learning regression model preview" width="100%">
 </a>
 
-<sub>FIG 004 · CLASSIFICATION OUTPUT · FROM SCRATCH</sub>
+<sub>FIG 004 · CLASSIFICATION CURVE · FROM SCRATCH</sub>
 
 ### [04 // Machine Learning Models](https://github.com/sahandkhodayi/Machine-learning-Models)
 
@@ -103,10 +104,10 @@ Linear and logistic regression implementations, including feature scaling, gradi
 <td width="50%" valign="top">
 
 <a href="https://github.com/sahandkhodayi/Math-Network">
-  <img src="assets/projects/math-network-placeholder.svg" alt="Math Network screenshot placeholder" width="100%">
+  <img src="assets/projects/math-network.jpg" alt="Math Network Fourier function surface preview" width="100%">
 </a>
 
-<sub>FIG 005 · VISUAL CAPTURE PENDING · FUNCTION APPROXIMATION</sub>
+<sub>FIG 005 · FUNCTION SURFACE · FOURIER FEATURES</sub>
 
 ### [05 // Math Network](https://github.com/sahandkhodayi/Math-Network)
 
@@ -118,10 +119,10 @@ An MLP exploring mathematical function approximation with generated data and Fou
 <td width="50%" valign="top">
 
 <a href="https://github.com/sahandkhodayi/ml-ai-library-projects">
-  <img src="https://raw.githubusercontent.com/sahandkhodayi/ml-ai-library-projects/main/Linear-Models/assets/Graph.png" alt="Linear model graph from the ML and AI foundations library" width="100%">
+  <img src="https://raw.githubusercontent.com/sahandkhodayi/ml-ai-library-projects/main/Linear-Models/assets/Graph.png" alt="Actual linear-model graph from the ML and AI foundations library" width="100%">
 </a>
 
-<sub>FIG 006 · FOUNDATIONS ARCHIVE · MATH → IMPLEMENTATION</sub>
+<sub>FIG 006 · ACTUAL MODEL OUTPUT · FOUNDATIONS ARCHIVE</sub>
 
 ### [06 // ML / AI Foundations Library](https://github.com/sahandkhodayi/ml-ai-library-projects)
 
