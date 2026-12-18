@@ -1,70 +1,82 @@
 <div align="center">
-<table>
-<tr>
-<td>
+
 <pre>
-    /\___/\
-   /       \
-  l  u   u  l
---l----*----l--
-   \   w   /
-     ======
-   /       \ __
-   l        l\ \
-   l        l/ /
-   l  l l   l /
-   \ ml lm /_/
+┌──────────────────────────────────────────────────────────────────────┐
+│  SAHAND // PERSONAL COMPUTING ENVIRONMENT                    [v0.20] │
+├──────────────────────────────────────────────────────────────────────┤
+│                                                                      │
+│   ███████╗ █████╗ ██╗  ██╗ █████╗ ███╗   ██╗██████╗                  │
+│   ██╔════╝██╔══██╗██║  ██║██╔══██╗████╗  ██║██╔══██╗                 │ 
+│   ███████╗███████║███████║███████║██╔██╗ ██║██║  ██║                 │
+│   ╚════██║██╔══██╗██╔══██║██╔══██║██║╚██╗██║██║  ██║                 │
+│   ███████║██║  ██║██║  ██║██║  ██║██║ ╚████║██████╔╝                 │
+│   ╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═════╝                  │
+│                                                                      │
+│           MACHINE LEARNING  /  SYSTEMS  /  LOW-LEVEL                 │
+│                                                                      │
+│                                                                      │
+│                                                                      │
+└──────────────────────────────────────────────────────────────────────┘
 </pre>
-</td>
-<td valign="middle" width="440">
-<p><code>root@sahand:~$ whoami</code></p>
-<p><strong>Sahand</strong> · Computer Engineering student</p>
-<p>🧠 AI / ML · ⚙️ Systems · low-level computing</p>
-<p>🐧 Arch Linux · LazyVim</p>
-<p>✨ Open to interesting projects and collaborations</p>
-</td>
-</tr>
-</table>
-<p><code>STATUS: BUILDING // BREAKING THINGS TO UNDERSTAND THEM</code></p>
-<p><a href="8d066866-9ff9-4951-b3ab-f9ba3a4c9cd8.png">[ view the full terminal project board ]</a></p>
+
+
+
+
 </div>
 
 ---
 
-## `/home/sahand/experiments`
+## <code>$ whoami</code>
 
-<sub>06 artifacts indexed · click a thumbnail or title to inspect the repository</sub>
+
+<pre>
+USER       sahand
+HOST       personal-workstation
+OS         Arch Linux
+EDITOR     LazyVim
+CURRENTLY  AI / ML + systems foundations
+INTERESTS  learning systems, computer architecture, operating systems,
+           low-level programming, intelligent agents
+MOOD       curious; occasionally segfaulting
+</pre>
+
+
+---
+
+## <code>$ ls -lah ~/experiments</code>
+
+<sub>FIELD ARCHIVE · 06 REPOSITORIES · SELECT A SPECIMEN TO OPEN ITS SOURCE</sub>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/sahandkhodayi/Number-Guesser">
-  <img src="assets/projects/number-guesser.jpg" alt="Number Guesser preview from the terminal project board" width="100%">
+<img src="assets/projects/number-guesser.jpg" alt="Number Guesser project preview" width="100%">
 </a>
 
-<sub>FIG 001 · INFERENCE INTERFACE · PYTORCH → C</sub>
+<sub>SPECIMEN 001 · INFERENCE PIPELINE · PYTORCH → C</sub>
 
-### [01 // Number Guesser](https://github.com/sahandkhodayi/Number-Guesser)
+### [01 / Number Guesser](https://github.com/sahandkhodayi/Number-Guesser)
 
 A handwritten-digit CNN trained in PyTorch, exported for native C inference, and wrapped in a Raylib desktop interface.
 
-`Python` · `PyTorch` · `C` · `Raylib`
+<code>Python</code> · <code>PyTorch</code> · <code>C</code> · <code>Raylib</code>
 
 </td>
 <td width="50%" valign="top">
 
 <a href="https://github.com/sahandkhodayi/Black-Hole">
-  <img src="assets/projects/black-hole.jpg" alt="Black Hole preview from the terminal project board" width="100%">
+<img src="assets/projects/black-hole.jpg" alt="Black Hole simulation preview" width="100%">
 </a>
 
-<sub>FIG 002 · PHOTON FIELD · SCHWARZSCHILD SPACETIME</sub>
+<sub>SPECIMEN 002 · GRAVITATIONAL LENSING · NUMERICAL PHYSICS</sub>
 
-### [02 // Black Hole](https://github.com/sahandkhodayi/Black-Hole)
+### [02 / Black Hole](https://github.com/sahandkhodayi/Black-Hole)
 
-Numerical light-bending simulations around a Schwarzschild black hole, with experiments comparing supervised MLP and PPO trajectory prediction.
+A numerical exploration of light trajectories around a Schwarzschild black hole, with experiments comparing supervised neural prediction and reinforcement learning.
 
-`Python` · `SciPy` · `ODEs` · `ML / RL`
+<code>Python</code> · <code>SciPy</code> · <code>ODEs</code> · <code>ML / RL</code>
 
 </td>
 </tr>
@@ -72,31 +84,31 @@ Numerical light-bending simulations around a Schwarzschild black hole, with expe
 <td width="50%" valign="top">
 
 <a href="https://github.com/sahandkhodayi/NN-s-from-scratch-with-viuals">
-  <img src="assets/projects/neural-network.jpg" alt="Neural network architecture preview" width="100%">
+<img src="assets/projects/neural-network.jpg" alt="Neural Network From Scratch preview" width="100%">
 </a>
 
-<sub>FIG 003 · NETWORK TOPOLOGY · NUMPY</sub>
+<sub>SPECIMEN 003 · BACKPROPAGATION · NUMPY</sub>
 
-### [03 // Neural Network From Scratch](https://github.com/sahandkhodayi/NN-s-from-scratch-with-viuals)
+### [03 / Neural Network From Scratch](https://github.com/sahandkhodayi/NN-s-from-scratch-with-viuals)
 
-A neural network implemented with NumPy: forward propagation, backpropagation, gradient descent, and visual training experiments.
+A neural network built with NumPy: forward propagation, backpropagation, gradient descent, and visual training experiments. No high-level training framework hiding the mechanics.
 
-`Python` · `NumPy` · `Neural Networks`
+<code>Python</code> · <code>NumPy</code> · <code>Neural Networks</code>
 
 </td>
 <td width="50%" valign="top">
 
 <a href="https://github.com/sahandkhodayi/Machine-learning-Models">
-  <img src="assets/projects/ml-models.jpg" alt="Machine learning regression model preview" width="100%">
+<img src="assets/projects/ml-models.jpg" alt="Machine Learning Models preview" width="100%">
 </a>
 
-<sub>FIG 004 · CLASSIFICATION CURVE · FROM SCRATCH</sub>
+<sub>SPECIMEN 004 · OPTIMIZATION · FROM-SCRATCH MODELS</sub>
 
-### [04 // Machine Learning Models](https://github.com/sahandkhodayi/Machine-learning-Models)
+### [04 / Machine Learning Models](https://github.com/sahandkhodayi/Machine-learning-Models)
 
-Linear and logistic regression implementations, including feature scaling, gradient descent, loss functions, evaluation, and training plots.
+Linear and logistic regression implementations, including feature scaling, gradient descent, loss functions, evaluation metrics, and training plots.
 
-`Python` · `NumPy` · `Optimization`
+<code>Python</code> · <code>NumPy</code> · <code>Optimization</code>
 
 </td>
 </tr>
@@ -104,31 +116,31 @@ Linear and logistic regression implementations, including feature scaling, gradi
 <td width="50%" valign="top">
 
 <a href="https://github.com/sahandkhodayi/Math-Network">
-  <img src="assets/projects/math-network.jpg" alt="Math Network Fourier function surface preview" width="100%">
+<img src="assets/projects/math-network.jpg" alt="Math Network Fourier function approximation preview" width="100%">
 </a>
 
-<sub>FIG 005 · FUNCTION SURFACE · FOURIER FEATURES</sub>
+<sub>SPECIMEN 005 · FUNCTION APPROXIMATION · FOURIER FEATURES</sub>
 
-### [05 // Math Network](https://github.com/sahandkhodayi/Math-Network)
+### [05 / Math Network](https://github.com/sahandkhodayi/Math-Network)
 
 An MLP exploring mathematical function approximation with generated data and Fourier features.
 
-`Python` · `PyTorch` · `NumPy`
+<code>Python</code> · <code>PyTorch</code> · <code>NumPy</code>
 
 </td>
 <td width="50%" valign="top">
 
 <a href="https://github.com/sahandkhodayi/ml-ai-library-projects">
-  <img src="https://raw.githubusercontent.com/sahandkhodayi/ml-ai-library-projects/main/Linear-Models/assets/Graph.png" alt="Actual linear-model graph from the ML and AI foundations library" width="100%">
+<img src="https://raw.githubusercontent.com/sahandkhodayi/ml-ai-library-projects/main/Linear-Models/assets/Graph.png" alt="Linear model graph from the ML and AI Foundations library" width="100%">
 </a>
 
-<sub>FIG 006 · ACTUAL MODEL OUTPUT · FOUNDATIONS ARCHIVE</sub>
+<sub>SPECIMEN 006 · NOTES + IMPLEMENTATIONS · FOUNDATIONS ARCHIVE</sub>
 
-### [06 // ML / AI Foundations Library](https://github.com/sahandkhodayi/ml-ai-library-projects)
+### [06 / ML & AI Foundations Library](https://github.com/sahandkhodayi/ml-ai-library-projects)
 
 A growing collection of notes and hands-on implementations covering the mathematics, algorithms, and core ideas behind machine learning.
 
-`Linear Algebra` · `Calculus` · `Probability` · `ML`
+<code>Linear Algebra</code> · <code>Calculus</code> · <code>Probability</code> · <code>ML</code>
 
 </td>
 </tr>
@@ -136,14 +148,4 @@ A growing collection of notes and hands-on implementations covering the mathemat
 
 ---
 
-## `/var/log/notes`
 
-```text
-[ OK ] curiosity.service
-[ OK ] archlinux.environment
-[RUN ] machine-learning.experiments
-[RUN ] systems-and-kernels.journey
-[WARN] sleep.schedule: not found
-```
-
-<sub>There is always another layer to understand.</sub>
