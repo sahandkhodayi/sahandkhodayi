@@ -21,7 +21,7 @@
 
 **Computer Engineering student · AI/ML builder · Systems enthusiast**
 
-[ REPOSITORIES ](https://github.com/sahandkhodayi?tab=repositories) · [ EXPERIMENTS ](#-home-sahandexperiments)
+[ REPOSITORIES ](https://github.com/sahandkhodayi?tab=repositories) · [ PROFILE README SOURCE ](https://github.com/sahandkhodayi/sahandkhodayi/blob/main/README.md)
 
 </div>
 
